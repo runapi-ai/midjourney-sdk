@@ -15,7 +15,7 @@ from runapi.midjourney import MidjourneyClient
 
 client = MidjourneyClient()
 result = client.text_to_image.run(
-    model="midjourney-v8.1",
+    model="midjourney-v8.2",
     prompt="A cobalt blue ceramic vase on white marble",
 )
 print(result.images[0].url)
@@ -29,6 +29,7 @@ Use `create`, `get`, and `run` for `text_to_image`, `edit_image`, `image_to_vide
 - Product docs: https://runapi.ai/docs/api/midjourney/text-to-image
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - V8.1 details: https://runapi.ai/models/midjourney/v8.1
+- V8.2 details: https://runapi.ai/models/midjourney/v8.2
 - Image editing details: https://runapi.ai/models/midjourney/edit-image
 - Image-to-video details: https://runapi.ai/models/midjourney/image-to-video
 - Repository: https://github.com/runapi-ai/midjourney-sdk

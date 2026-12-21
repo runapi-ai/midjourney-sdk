@@ -21,6 +21,7 @@ type TaskStatus string
 const (
 	// ModelV81 generates images with Midjourney V8.1.
 	ModelV81 TextToImageModel = "midjourney-v8.1"
+	ModelV82 TextToImageModel = "midjourney-v8.2"
 	// ModelEditImage applies prompt-guided edits to an image.
 	ModelEditImage EditImageModel = "midjourney-edit-image"
 	// ModelImageToVideo animates a source image.

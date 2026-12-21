@@ -42,7 +42,7 @@ import { MidjourneyClient } from '@runapi.ai/midjourney';
 
 const client = new MidjourneyClient();
 const result = await client.textToImage.run({
-  model: 'midjourney-v8.1',
+  model: 'midjourney-v8.2',
   prompt: 'A cobalt blue ceramic vase on white marble',
 });
 
@@ -51,7 +51,7 @@ console.log(result.images[0].url);
 
 ## Resources
 
-- `textToImage`: create, get, or create-and-poll a `midjourney-v8.1` image task.
+- `textToImage`: create, get, or create-and-poll a `midjourney-v8.1` or `midjourney-v8.2` image task.
 - `editImage`: create, get, or create-and-poll a prompt-guided image edit.
 - `imageToVideo`: create, get, or create-and-poll a video task from a source image.
 - `extendVideo`: extend the first video from an account-owned completed `imageToVideo` task. Extension tasks cannot be chained.
@@ -74,6 +74,7 @@ Generated media URLs are temporary. Download and store results in your own durab
 - Product docs: https://runapi.ai/docs/api/midjourney/text-to-image
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - V8.1 text-to-image details: https://runapi.ai/models/midjourney/v8.1
+- V8.2 text-to-image details: https://runapi.ai/models/midjourney/v8.2
 - Image editing details: https://runapi.ai/models/midjourney/edit-image
 - Image-to-video details: https://runapi.ai/models/midjourney/image-to-video
 - Provider page: https://runapi.ai/providers/midjourney

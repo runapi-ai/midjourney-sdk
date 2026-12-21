@@ -8,7 +8,7 @@ Gradle:
 
 ```kotlin
 dependencies {
-  implementation("ai.runapi:runapi-midjourney:0.4.0")
+  implementation("ai.runapi:runapi-midjourney:0.5.0")
 }
 ```
 
@@ -21,7 +21,7 @@ MidjourneyClient client = MidjourneyClient.builder()
 
 CompletedTextToImageResponse result = client.textToImage().run(
     TextToImageParams.builder()
-        .model(TextToImageModel.MIDJOURNEY_V8_1)
+        .model(TextToImageModel.MIDJOURNEY_V8_2)
         .prompt("A cobalt blue ceramic vase on white marble")
         .build()
 );
@@ -35,6 +35,7 @@ Use `create`, `get`, and `run` for image and video tasks, including `extendVideo
 - Product docs: https://runapi.ai/docs/api/midjourney/text-to-image
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - V8.1 details: https://runapi.ai/models/midjourney/v8.1
+- V8.2 details: https://runapi.ai/models/midjourney/v8.2
 - Image editing details: https://runapi.ai/models/midjourney/edit-image
 - Image-to-video details: https://runapi.ai/models/midjourney/image-to-video
 - Repository: https://github.com/runapi-ai/midjourney-sdk

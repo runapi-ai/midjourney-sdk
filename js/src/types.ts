@@ -1,6 +1,6 @@
 import type { AsyncTaskStatus, TaskResponse } from '@runapi.ai/core';
 
-export type MidjourneyTextToImageModel = 'midjourney-v8.1';
+export type MidjourneyTextToImageModel = 'midjourney-v8.1' | 'midjourney-v8.2';
 export type MidjourneyEditImageModel = 'midjourney-edit-image';
 export type MidjourneyImageToVideoModel = 'midjourney-image-to-video';
 export type MidjourneyOutputResolution = '480p';

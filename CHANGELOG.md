@@ -1,5 +1,11 @@
 # Changelog
 
+## [java/v0.5.0](https://github.com/runapi-ai/midjourney-sdk/releases/tag/java%2Fv0.5.0) - 2026-12-21
+
+### Added
+- Use midjourney-v8.2 for standard fast image generation with optional prompt translation and split images.
+
+
 ## [python/v0.9.0](https://github.com/runapi-ai/midjourney-sdk/releases/tag/python%2Fv0.9.0) - 2026-11-30
 
 ### Breaking

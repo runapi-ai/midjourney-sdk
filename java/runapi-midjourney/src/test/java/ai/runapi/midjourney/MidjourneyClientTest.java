@@ -71,7 +71,7 @@ class MidjourneyClientTest {
 
     client.textToImage().create(
         TextToImageParams.builder()
-            .model(TextToImageModel.MIDJOURNEY_V8_1)
+            .model(TextToImageModel.MIDJOURNEY_V8_2)
             .prompt("A small red cube on a plain white table, studio product photo")
             .enablePromptTranslation(true)
             .includeSplitImages(true)
@@ -82,6 +82,7 @@ class MidjourneyClientTest {
     assertEquals("/api/v1/midjourney/text_to_image", transport.request.getPath());
     JsonNode body = bodyJson(transport.request);
     assertNotNull(body);
+    assertEquals("midjourney-v8.2", body.get("model").asText());
     assertEquals(true, body.get("enable_prompt_translation").asBoolean());
     assertEquals(true, body.get("include_split_images").asBoolean());
   }

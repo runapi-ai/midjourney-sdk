@@ -18,7 +18,7 @@ describe('Midjourney resources', () => {
     const resource = new TextToImage(mockHttp);
 
     await resource.create({
-      model: 'midjourney-v8.1',
+      model: 'midjourney-v8.2',
       prompt: 'A cobalt vase on white marble',
       enable_prompt_translation: true,
       include_split_images: false,
@@ -26,7 +26,7 @@ describe('Midjourney resources', () => {
 
     expect(mockHttp.request).toHaveBeenCalledWith('POST', '/api/v1/midjourney/text_to_image', {
       body: {
-        model: 'midjourney-v8.1',
+        model: 'midjourney-v8.2',
         prompt: 'A cobalt vase on white marble',
         enable_prompt_translation: true,
         include_split_images: false,

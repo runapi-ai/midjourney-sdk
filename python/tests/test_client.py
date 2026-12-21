@@ -52,7 +52,7 @@ def test_async_resources_use_public_paths_and_flat_bodies():
     client = MidjourneyClient(api_key="k", http_client=fake)
 
     client.text_to_image.create(
-        model="midjourney-v8.1",
+        model="midjourney-v8.2",
         prompt="A cobalt vase",
         include_split_images=False,
     )
@@ -79,7 +79,7 @@ def test_async_resources_use_public_paths_and_flat_bodies():
         (
             "post",
             "/api/v1/midjourney/text_to_image",
-            {"model": "midjourney-v8.1", "prompt": "A cobalt vase", "include_split_images": False},
+            {"model": "midjourney-v8.2", "prompt": "A cobalt vase", "include_split_images": False},
         ),
         ("get", "/api/v1/midjourney/text_to_image/task_1", None),
         (

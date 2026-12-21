@@ -7,7 +7,7 @@ RSpec.describe "Midjourney resources" do
 
   it "posts and gets text-to-image tasks" do
     resource = RunApi::Midjourney::Resources::TextToImage.new(http)
-    params = {model: "midjourney-v8.1", prompt: "A cobalt vase", include_split_images: false}
+    params = {model: "midjourney-v8.2", prompt: "A cobalt vase", include_split_images: false}
 
     expect(http).to receive(:request).with(:post, "/api/v1/midjourney/text_to_image", body: params).and_return("id" => "t-1")
     resource.create(**params)

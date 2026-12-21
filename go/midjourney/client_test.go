@@ -98,7 +98,7 @@ func TestTextToImageCreateAndGet(t *testing.T) {
 	split := false
 
 	_, err := client.TextToImage.Create(context.Background(), TextToImageParams{
-		Model:                   ModelV81,
+		Model:                   ModelV82,
 		Prompt:                  "A cobalt vase on white marble",
 		EnablePromptTranslation: &translate,
 		IncludeSplitImages:      &split})
@@ -109,7 +109,7 @@ func TestTextToImageCreateAndGet(t *testing.T) {
 		t.Fatalf("unexpected create request: %s %s", stub.method, stub.path)
 	}
 	body := stub.body.(map[string]any)
-	if body["model"] != string(ModelV81) || body["prompt"] != "A cobalt vase on white marble" {
+	if body["model"] != string(ModelV82) || body["prompt"] != "A cobalt vase on white marble" {
 		t.Fatalf("unexpected body: %#v", body)
 	}
 	if body["translation"] != nil || body["split_images"] != nil || body["enable_prompt_translation"] != true || body["include_split_images"] != false {

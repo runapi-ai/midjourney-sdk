@@ -13,7 +13,7 @@ go get github.com/runapi-ai/midjourney-sdk/go@latest
 ```go
 client, err := midjourney.NewClient()
 result, err := client.TextToImage.Run(context.Background(), midjourney.TextToImageParams{
-  Model:  midjourney.ModelV81,
+  Model:  midjourney.ModelV82,
   Prompt: "A cobalt blue ceramic vase on white marble",
 })
 fmt.Println(result.Images[0].URL)
@@ -27,6 +27,7 @@ Use `Create`, `Get`, and `Run` for `TextToImage`, `EditImage`, `ImageToVideo`, a
 - Product docs: https://runapi.ai/docs/api/midjourney/text-to-image
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - V8.1 details: https://runapi.ai/models/midjourney/v8.1
+- V8.2 details: https://runapi.ai/models/midjourney/v8.2
 - Image editing details: https://runapi.ai/models/midjourney/edit-image
 - Image-to-video details: https://runapi.ai/models/midjourney/image-to-video
 - Repository: https://github.com/runapi-ai/midjourney-sdk
