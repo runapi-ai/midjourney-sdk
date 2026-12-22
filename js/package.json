@@ -3,7 +3,7 @@
   "runapi": {
     "slug": "midjourney"
   },
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "RunAPI Midjourney SDK for image generation, editing, image-to-video, first-video extension, and image helper workflows in JavaScript, Python, Ruby, Go, Java, and PHP",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
